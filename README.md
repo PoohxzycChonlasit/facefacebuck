@@ -1,5 +1,8 @@
 # 🚀 facefacebuck
 
+**Project status:** Portfolio learning project. The repository contains a Next.js frontend and a NestJS API; this README documents local development, not a production service.
+
+
 **facefacebuck** คือเว็บแอปพลิเคชันประเภท Social Network (Facebook Clone) แบบ Full-stack ที่พัฒนาด้วย TypeScript ทั้งในส่วนของ Frontend และ Backend
 
 ---
